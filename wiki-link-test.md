@@ -1,2 +1,2 @@
 wiki link here
-new [link](../newlinktest)
+new [link](./newlinktest)
